@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="인천대학교 안전공학과 지능형건설안전연구실(ICSL, 지도교수 오태근) — 인공지능과 스마트 센싱으로 건설현장 안전을 연구합니다.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="인천대학교 지능형건설안전연구실">
+  <meta property="og:title" content="공지사항 | 지능형건설안전연구실">
+  <meta property="og:description" content="인천대학교 안전공학과 지능형건설안전연구실(ICSL, 지도교수 오태근) — 인공지능과 스마트 센싱으로 건설현장 안전을 연구합니다.">
+  <meta property="og:image" content="https://inu-icsl.github.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://inu-icsl.github.io/notice.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://inu-icsl.github.io/notice.html">
+  <link rel="alternate" hreflang="ko" href="https://inu-icsl.github.io/notice.html">
+  <link rel="alternate" hreflang="en" href="https://inu-icsl.github.io/notice-en.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <!-- 검색 등록 인증 태그 자리 (구글·네이버에서 받은 태그를 이 줄 아래에 붙여 넣으세요) -->
+  <title>공지사항 | 지능형건설안전연구실</title>
+  <link rel="preload" href="fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts/pretendard.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-hero"><div class="container"><h1>공지사항</h1></div></div>
+
+  <section>
+    <div class="container">
+      <!--
+        새 공지 추가 방법:
+        아래 <details class="notice"> ... </details> 블록 하나를 통째로 복사해서
+        목록 맨 위에 붙여 넣고 id, 날짜, 분류, 제목, 본문을 바꾸세요.
+        - 분류(tag): 모집 / 소식 / 수상 / 학회 등 자유롭게
+        - 상태(status): <span class="status open">모집 중</span> 또는
+                        <span class="status closed">마감</span> (모집 공고가 아니면 지우세요)
+        - 맨 위 3개가 홈 화면 Latest News에 자동으로 표시됩니다.
+      -->
+      <div class="notice-list">
+
+        <details class="notice" id="year-end-party-2026" open>
+          <summary>
+            <span class="n-date">2026.12.03</span>
+            <span class="n-tag">행사</span>
+            <span class="n-title">2026 ICSL 송년회 날짜 조사</span>
+            <span class="status open">조사 중</span>
+          </summary>
+          <div class="n-body">
+            <p>지능형건설안전연구실(ICSL) 송년회를 엽니다. 재학생과 졸업생 모두 한자리에 모여 한 해를 마무리하려고 합니다. 참석 가능한 날짜를 모두 체크해 주시면, 가장 많이 가능한 날로 정해 다시 안내드리겠습니다.</p>
+
+            <h4>○ 후보 날짜 (모두 토요일)</h4>
+            <ul class="date-chips">
+              <li>2027. 1. 2 (토)</li><li>1. 9 (토)</li><li>1. 16 (토)</li><li>1. 23 (토)</li><li>1. 30 (토)</li>
+            </ul>
+
+            <h4>○ 대상</h4>
+            <ul><li>지능형건설안전연구실 재학생 및 졸업생 모두</li></ul>
+
+            <h4>○ 날짜 체크하기</h4>
+            <p>가능한 날짜를 <strong>모두</strong> 선택해 주세요. (중복 선택 가능)</p>
+            <iframe class="notice-frame" src="https://docs.google.com/forms/d/e/1FAIpQLScRgK81fymdAFUc4QBdH89R__w6l8sIWjRTcbSCnaTv9RQ5fQ/viewform?embedded=true" height="900" loading="lazy" title="송년회 날짜 조사" id="party-form">로딩 중…</iframe>
+            <p><a class="btn-cta" href="https://docs.google.com/forms/d/e/1FAIpQLScRgK81fymdAFUc4QBdH89R__w6l8sIWjRTcbSCnaTv9RQ5fQ/viewform" target="_blank" rel="noopener">새 창에서 날짜 체크하기 →</a></p>
+
+            <h4>○ 현재 날짜별 가능 인원</h4>
+            <div id="party-chart" class="pchart" data-src="https://script.google.com/macros/s/AKfycbxIsbKKRIA1GLsWw7lEwwUJ6lg-AaxPcueOKxzCLZylUrITfH1vwOega6liMm2i4AEi/exec">
+              <div class="pc-row"><span class="pc-d">1/2(토)</span><span class="pc-bar"><i style="width:0"></i></span><b>0</b></div>
+              <div class="pc-row"><span class="pc-d">1/9(토)</span><span class="pc-bar"><i style="width:0"></i></span><b>0</b></div>
+              <div class="pc-row"><span class="pc-d">1/16(토)</span><span class="pc-bar"><i style="width:0"></i></span><b>0</b></div>
+              <div class="pc-row"><span class="pc-d">1/23(토)</span><span class="pc-bar"><i style="width:0"></i></span><b>0</b></div>
+              <div class="pc-row"><span class="pc-d">1/30(토)</span><span class="pc-bar"><i style="width:0"></i></span><b>0</b></div>
+              <p class="pc-meta">응답 <span class="pc-n">0</span>명 · <span class="pc-t">불러오는 중…</span></p>
+            </div>
+            <p class="muted" style="font-size:13px">응답을 제출하면 그래프가 바로 갱신됩니다. 응답자 이름은 공개되지 않습니다.</p>
+
+            <h4>○ 일정</h4>
+            <ul>
+              <li>날짜 조사 마감: 2026년 12월 31일(목)</li>
+              <li>날짜·장소·시간은 확정 후 이 공지와 단톡방으로 안내합니다.</li>
+            </ul>
+
+            <h4>○ 문의</h4>
+            <ul><li>오태근 교수: <a href="mailto:tkoh@inu.ac.kr">tkoh@inu.ac.kr</a></li></ul>
+          </div>
+        </details>
+
+        <details class="notice" id="researcher-recruit">
+          <summary>
+            <span class="n-date">2026.12.02</span>
+            <span class="n-tag">모집</span>
+            <span class="n-title">지능형건설안전연구실(ICSL) 연구원 모집</span>
+            <span class="status open">상시 모집</span>
+          </summary>
+          <div class="n-body">
+            <p>인천대학교 안전공학과 지능형건설안전연구실(지도교수: 오태근)에서 연구과제를 함께 수행할 연구원을 모집합니다. 건설안전과 인공지능 연구에 관심 있는 분들의 많은 지원 바랍니다.</p>
+
+            <h4>○ 모집 내용</h4>
+            <ul>
+              <li>모집 분야: 연구원 (학사·석사 학위 소지자)</li>
+              <li>모집 인원: 1~2명</li>
+              <li>자격: 안전공학, 토목·건축공학, 컴퓨터공학 등 관련 전공 학사 이상 (졸업 예정자 포함)</li>
+              <li>근무 형태: 전일제 (근무 시간은 면담 시 협의)</li>
+              <li>급여: 학내 기준에 따라 면담 시 협의</li>
+            </ul>
+
+            <h4>○ 주요 업무</h4>
+            <ul>
+              <li>국가 연구과제 및 공공기관 용역 수행</li>
+              <li>건설현장 영상·센서 데이터 수집, 구축, 분석</li>
+              <li>AI 모델 개발과 실험 (컴퓨터 비전, LLM 등)</li>
+              <li>연구 보고서와 논문 작성 지원</li>
+            </ul>
+            <p class="muted">※ Python, 딥러닝, 데이터 분석 경험자 우대. 연구원으로 근무하며 대학원 진학도 함께 상담할 수 있습니다.</p>
+
+            <h4>○ 모집 기간</h4>
+            <ul><li>상시 모집</li></ul>
+
+            <h4>○ 지원 방법</h4>
+            <ul><li>이메일로 연락 주세요: <a href="mailto:tkoh@inu.ac.kr">tkoh@inu.ac.kr</a> (오태근 교수)</li></ul>
+
+            <h4>○ 근무 장소</h4>
+            <ul><li>지능형건설안전연구실 (공과대학 C동 350호)</li></ul>
+
+            <h4>○ 문의</h4>
+            <ul><li>오태근 교수: 032-835-8294 / <a href="mailto:tkoh@inu.ac.kr">tkoh@inu.ac.kr</a></li></ul>
+          </div>
+        </details>
+
+        <details class="notice" id="undergrad-recruit">
+          <summary>
+            <span class="n-date">2026.12.02</span>
+            <span class="n-tag">모집</span>
+            <span class="n-title">지능형건설안전연구실(ICSL) 학부연구생 모집</span>
+            <span class="status open">상시 모집</span>
+          </summary>
+          <div class="n-body">
+            <p>인천대학교 안전공학과 지능형건설안전연구실(Intelligent Construction Safety Lab, 지도교수: 오태근)에서 학부연구생을 모집합니다. 건설안전과 인공지능 연구에 관심 있는 학생들의 많은 지원 바랍니다.</p>
+
+            <h4>○ 모집 내용</h4>
+            <ul>
+              <li>모집 인원: 2명 내외</li>
+              <li>대상: 안전공학과 학부 2~4학년 (대학원 진학에 관심 있는 학생 환영)</li>
+              <li>근무 시간: 수업 일정을 고려하여 면담 시 협의</li>
+              <li>급여: 월 100만 원</li>
+            </ul>
+
+            <h4>○ 모집 기간</h4>
+            <ul><li>상시 모집</li></ul>
+
+            <h4>○ 지원 방법</h4>
+            <ul><li>이메일로 연락 주세요: <a href="mailto:tkoh@inu.ac.kr">tkoh@inu.ac.kr</a> (오태근 교수)</li></ul>
+
+            <h4>○ 주요 연구 분야</h4>
+            <ol>
+              <li><strong>AI 기반 건설현장 안전 모니터링</strong>: 영상 기반 위험 탐지(추락, 보호구 착용, 장비–근로자 근접), 비전–언어 모델(VLM) 활용</li>
+              <li><strong>웨어러블 센서 기반 근로자 안전·건강 분석</strong>: IMU 센서를 이용한 위험 자세 인식, 인간공학적 위험 평가</li>
+              <li><strong>생성형 AI 활용 건설안전 연구</strong>: 대규모 언어모델(LLM)을 이용한 사고 예측과 유해·위험요인 식별</li>
+              <li><strong>스마트 건설안전기술과 AR/VR</strong>: 원격조종 인터페이스, 가상현실 안전교육</li>
+            </ol>
+            <p class="muted">※ Python이나 딥러닝 경험이 있으면 우대하지만, 없어도 괜찮습니다. 연구실에서 함께 배워 나갑니다.</p>
+
+            <h4>○ 지원 사항</h4>
+            <ul>
+              <li>개인 연구 공간 제공</li>
+              <li>논문, 학회 발표 등 연구 성과를 낼 기회</li>
+              <li>대학원 진학과 진로 상담</li>
+            </ul>
+
+            <h4>○ 근무 장소</h4>
+            <ul><li>지능형건설안전연구실 (공과대학 C동 350호)</li></ul>
+
+            <h4>○ 문의</h4>
+            <ul><li>오태근 교수: 032-835-8294 / <a href="mailto:tkoh@inu.ac.kr">tkoh@inu.ac.kr</a></li></ul>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+    <script>
+  /* 송년회 날짜별 인원: 구글 Apps Script 웹 앱에서 실시간으로 받아 막대로 그림 */
+  (function(){
+    const box=document.getElementById("party-chart"); if(!box) return;
+    const src=box.dataset.src; if(!src||src==="WEBAPP_URL") return;
+    function draw(d){
+      const max=Math.max(1,...d.dates.map(x=>x.count)); const top=Math.max(...d.dates.map(x=>x.count));
+      const rows=box.querySelectorAll(".pc-row");
+      d.dates.forEach((x,k)=>{ const r=rows[k]; if(!r) return;
+        r.querySelector(".pc-d").textContent=x.date;
+        r.querySelector("i").style.width=(x.count/max*100)+"%";
+        r.querySelector("b").textContent=x.count;
+        r.classList.toggle("top", x.count>0 && x.count===top); });
+      box.querySelector(".pc-n").textContent=d.responses;
+      box.querySelector(".pc-t").textContent=new Date().toLocaleTimeString("ko-KR",{hour:"2-digit",minute:"2-digit",second:"2-digit"})+" 기준";
+    }
+    function load(){ fetch(src+"?t="+Date.now()).then(r=>r.json()).then(draw).catch(()=>{ box.querySelector(".pc-t").textContent="잠시 후 다시 시도합니다"; }); }
+    load(); setInterval(load, 15000);
+    const fr=document.getElementById("party-form"); let n=0;
+    if(fr) fr.addEventListener("load",()=>{ if(++n>1){ setTimeout(load,1500); setTimeout(load,5000); } });
+  })();
+  </script>
+  <script src="js/main.js"></script>
+  <script>
+    // 1) 주소 끝에 #공지id 가 있으면 그 공지를 펼치고 그 위치로 이동
+    function openFromHash() {
+      const t = location.hash && document.getElementById(location.hash.slice(1));
+      if (t && t.tagName === "DETAILS") { t.open = true; t.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    }
+    openFromHash();
+    window.addEventListener("hashchange", openFromHash);
+
+    // 2) 각 공지 본문 맨 아래에 "공지 링크 복사" 버튼 자동 추가
+    document.querySelectorAll("details.notice").forEach((d) => {
+      const url = location.origin + location.pathname + "#" + d.id;
+      const bar = document.createElement("div");
+      bar.className = "n-share";
+      bar.innerHTML = `<button type="button">🔗 이 공지 링크 복사</button><span class="n-url">${url}</span>`;
+      const btn = bar.querySelector("button");
+      btn.onclick = async () => {
+        try { await navigator.clipboard.writeText(url); }
+        catch (e) { const r = document.createRange(); r.selectNode(bar.querySelector(".n-url")); getSelection().removeAllRanges(); getSelection().addRange(r); document.execCommand("copy"); }
+        btn.textContent = "✔ 복사되었습니다";
+        setTimeout(() => (btn.textContent = "🔗 이 공지 링크 복사"), 2000);
+      };
+      d.querySelector(".n-body").appendChild(bar);
+      // 공지를 열면 주소창도 그 공지 주소로 바뀜 (그대로 복사해 공유 가능)
+      d.addEventListener("toggle", () => { if (d.open) history.replaceState(null, "", "#" + d.id); });
+    });
+  </script>
+</body>
+</html>
